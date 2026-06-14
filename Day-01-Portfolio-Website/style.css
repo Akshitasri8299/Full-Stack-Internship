@@ -1,72 +1,106 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, sans-serif;
-}
-
 body{
-    background:#f4f6f9;
-    color:#333;
-}
-
-header{
-    background:#2563eb;
-    color:white;
-    text-align:center;
-    padding:40px 20px;
-}
-
-header h1{
-    margin-bottom:10px;
-}
-
-.links{
-    margin-top:15px;
-}
-
-.links a{
-    color:white;
-    text-decoration:none;
-    margin:0 10px;
-}
-
-.card{
-    background:white;
-    width:80%;
-    margin:20px auto;
-    padding:20px;
-    border-radius:10px;
-    box-shadow:0 2px 8px rgba(0,0,0,0.1);
-}
-
-.card h2{
-    color:#2563eb;
-    margin-bottom:15px;
-}
-
-.card h3{
-    margin-top:10px;
-}
-
-.skills{
+    background-color:rgb(90, 89, 89);
+    min-height: 100vh;
     display:flex;
-    flex-wrap:wrap;
-    gap:10px;
+    flex-direction: column;
 }
-
-.skills span{
-    background:#2563eb;
-    color:white;
-    padding:8px 15px;
-    border-radius:20px;
-}
-
-ul{
-    margin-left:20px;
-}
-
-footer{
-    text-align:center;
+header{
+    background-color:white;
     padding:20px;
+}
+nav{
+    display: flex;
+    justify-content:flex-end;
+    gap: 20px;
+}
+h1{
+    color:white;
+    font-size:60px;
+}
+.htmlpage{
+    color:yellow;
+    font-size: 20px;
+} 
+img{
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    object-fit: cover;
+    float: right;
+    margin-top:-200px;
+}
+footer{
+    padding:20px;
+    text-align: center;
+}
+.about{
+   text-align:left;
+}
+.aboutcard{
+    width: 700px;
+    padding: 30px;
+    background-color: #808080;
+    color: white;
+    border-radius: 20px;
+    margin:20px;
+}
+.aboutcard h2{
+    color: lightblue;
+}
+
+.skillsheading h1{
+    text-align: center;
+}
+
+.skillscontainer{
+    display: flex;
+    background-color:rgb(211, 211, 203);
+    flex-wrap: wrap-reverse;
+    justify-content: center;
+    gap: 30px;
+    padding:70px;
+}
+
+.skillcard{
+    width: 300px;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: #808080;
+    color: white;
+}
+
+.skillcard h2{
+    color: lightblue;
+}.education{
+    padding: 50px;
+    background-color: rgb(211, 211, 203);
+}
+
+.education-heading h1{
+    font-size: 50px;
+    color:darkslategray;
+}
+
+.education-container{
+    display: flex;
+    justify-content:left;
+}
+
+.education-card{
+    width: 700px;
+    padding: 30px;
+    background-color: #808080;
+    color: white;
+    border-radius: 20px;
+
+}
+
+.education-card h2{
+    color: lightblue;
+    margin-bottom: 20px;
+}
+
+.education-card p{
+    font-size: 20px;
+    line-height: 1.8;
 }
